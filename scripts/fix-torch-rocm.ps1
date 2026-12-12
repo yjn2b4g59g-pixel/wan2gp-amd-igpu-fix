@@ -35,9 +35,9 @@ $ErrorActionPreference = 'Stop'
 # from https://github.com/scottt/rocm-TheRock/releases
 $base = "https://github.com/scottt/rocm-TheRock/releases/download/v6.5.0rc-pytorch-gfx110x"
 $wheels = @(
-    "$base/torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl",
-    "$base/torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl",
-    "$base/torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl"
+    "$base/torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl#sha256=b79b0c7d0088375fa36d912cd71e2eec13ac07f9d743b9aa27f3dc4bb1fdf5b1",
+    "$base/torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl#sha256=4c64fdc0bd11ac066901f93180df2598e305111cbe1b5c53bb12a32f7a054c4c",
+    "$base/torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl#sha256=88a6e2c00506e3f87403316dc76487d04b49adcd76f84fc8d2b3b67a4a3f8ac1"
 )
 
 # CUDA-only packages. Leaving these installed crashes the first generation.

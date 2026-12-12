@@ -104,8 +104,12 @@ python -m pip uninstall -y torch torchvision torchaudio sageattention spas_sage_
 ```
 
 ```powershell
-python -m pip install https://github.com/scottt/rocm-TheRock/releases/download/v6.5.0rc-pytorch-gfx110x/torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl https://github.com/scottt/rocm-TheRock/releases/download/v6.5.0rc-pytorch-gfx110x/torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl https://github.com/scottt/rocm-TheRock/releases/download/v6.5.0rc-pytorch-gfx110x/torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl
+python -m pip install https://github.com/scottt/rocm-TheRock/releases/download/v6.5.0rc-pytorch-gfx110x/torch-2.7.0a0+rocm_git3f903c3-cp311-cp311-win_amd64.whl#sha256=b79b0c7d0088375fa36d912cd71e2eec13ac07f9d743b9aa27f3dc4bb1fdf5b1 https://github.com/scottt/rocm-TheRock/releases/download/v6.5.0rc-pytorch-gfx110x/torchvision-0.22.0+9eb57cd-cp311-cp311-win_amd64.whl#sha256=4c64fdc0bd11ac066901f93180df2598e305111cbe1b5c53bb12a32f7a054c4c https://github.com/scottt/rocm-TheRock/releases/download/v6.5.0rc-pytorch-gfx110x/torchaudio-2.7.0a0+52638ef-cp311-cp311-win_amd64.whl#sha256=88a6e2c00506e3f87403316dc76487d04b49adcd76f84fc8d2b3b67a4a3f8ac1
 ```
+
+Each URL ends in `#sha256=...`. pip checks the download against that hash and refuses a
+wheel that was changed after this repository was published. The wheels come from a community
+build, not from the PyTorch project, so keep the hashes when you copy the command.
 
 Those wheels are `cp311`, so the environment has to be Python 3.11.
 
